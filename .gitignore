@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Secrets
+.env
+.env.*
+
+# Dataset
+data/
+
+# Trained models
+models/*.pkl
+models/*.joblib
+
+# Generated reports
+reports/*
+
+# MLflow
+mlruns/
+mlflow.db
+mlflow.db-shm
+mlflow.db-wal/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Model artifacts
+models/*.pkl
+models/*.joblib
+models/*.txt
+!models/random_forest_threshold.txt
+
