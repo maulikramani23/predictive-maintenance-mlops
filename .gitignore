@@ -42,3 +42,8 @@ models/*.joblib
 models/*.txt
 !models/random_forest_threshold.txt
 
+# Monitoring generated files
+monitoring/__pycache__/
+monitoring/data_drift_report.html
+monitoring/drift_results.json
+monitoring/drift_summary.csv
